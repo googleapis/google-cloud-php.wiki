@@ -3,3 +3,7 @@ This page tracks features requested by users, and accepted as future features by
 ### google/cloud-firestore
 
 * [Retrieve document and all nested documents](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/761)
+
+### google/cloud-trace
+
+* [Use monotonic time when available in PHP](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/755)
