@@ -1,5 +1,9 @@
 This page tracks features requested by users, and accepted as future features by contributors.
 
+### google/cloud-bigquery
+
+* [Replace calls to `getQueryResults` with `listTableData`](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/718)
+
 ### google/cloud-firestore
 
 * [Retrieve document and all nested documents](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/761)
