@@ -19,3 +19,7 @@ This page tracks features requested by users, and accepted as future features by
 ### google/cloud-trace
 
 * [Use monotonic time when available in PHP](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/755)
+
+### Asynchronous request support
+
+* [Asynchronous request support](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/31)
