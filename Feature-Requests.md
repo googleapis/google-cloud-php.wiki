@@ -16,6 +16,10 @@ This page tracks features requested by users, and accepted as future features by
 
 * Add support for `updateTopic` and `updateSnapshot`.
 
+### google/cloud-spanner
+
+* [Add support for struct params](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/443)
+
 ### google/cloud-trace
 
 * [Use monotonic time when available in PHP](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/755)
