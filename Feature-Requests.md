@@ -27,3 +27,7 @@ This page tracks features requested by users, and accepted as future features by
 ### Script to generate/update service definitions
 
 * [Script to build service definition files](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/15)
+
+### Documentation for integrating an OAuth workflow
+
+* [using oauth](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/328)
