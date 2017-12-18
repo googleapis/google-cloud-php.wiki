@@ -31,3 +31,8 @@ This page tracks features requested by users, and accepted as future features by
 ### Documentation for integrating an OAuth workflow
 
 * [using oauth](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/328)
+
+### Generic debug utility
+
+* [Implement a generic debug utility](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/586)
+* [Default BatchTrait debug output will not write to stderr as expected](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/672)
