@@ -46,3 +46,7 @@ This page tracks features requested by users, and accepted as future features by
 
 * [Integration test with `google/apiclient`](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/270)
 * [Make sure links are not outdated as part of our CI process](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/384)
+
+### Compute
+
+* [Compute should use guzzle by default](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/359)
