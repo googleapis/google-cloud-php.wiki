@@ -37,3 +37,7 @@ This page tracks features requested by users, and accepted as future features by
 
 * [Implement a generic debug utility](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/586)
 * [Default BatchTrait debug output will not write to stderr as expected](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/672)
+
+### Testing
+
+* [Integration test with `google/apiclient`](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/270)
