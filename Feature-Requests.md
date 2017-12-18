@@ -28,9 +28,10 @@ This page tracks features requested by users, and accepted as future features by
 
 * [Script to build service definition files](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/15)
 
-### Documentation for integrating an OAuth workflow
+### Documentation improvements
 
 * [using oauth](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/328)
+* [configuring guzzle options, middleware](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/206)
 
 ### Generic debug utility
 
