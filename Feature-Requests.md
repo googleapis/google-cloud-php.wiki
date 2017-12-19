@@ -36,6 +36,7 @@ This page tracks features requested by users, and accepted as future features by
 
 * [using oauth](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/328)
 * [configuring guzzle options, middleware](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/206)
+* [how to use timeouts](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/590)
 
 ### Generic debug utility
 
