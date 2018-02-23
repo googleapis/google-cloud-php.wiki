@@ -4,6 +4,11 @@ This page tracks features requested by users, and accepted as future features by
 
 * [Replace calls to `getQueryResults` with `listTableData`](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/718)
 
+### google/cloud-datastore
+
+* Rename `Key:::keyObject()` to `Key::toArray()`.
+* Remove embedded entity to array.
+
 ### google/cloud-firestore
 
 * [Retrieve document and all nested documents](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/761)
