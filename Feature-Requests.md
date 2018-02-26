@@ -6,7 +6,7 @@ This page tracks features requested by users, and accepted as future features by
 
 ### google/cloud-datastore
 
-* Rename `Key:::keyObject()` to `Key::toArray()`.
+* Rename `Key::keyObject()` to `Key::toArray()`. (major version)
 * Remove embedded entity to array.
 
 ### google/cloud-firestore
@@ -24,6 +24,7 @@ This page tracks features requested by users, and accepted as future features by
 ### google/cloud-spanner
 
 * [Add support for struct params](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/443)
+* Rename `*Object()` methods to `toArray()`. (major version)
 
 ### google/cloud-trace
 
