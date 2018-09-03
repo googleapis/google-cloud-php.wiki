@@ -3,7 +3,6 @@ This page tracks features requested by users, and accepted as future features by
 ### google/cloud-bigquery
 
 * [Replace calls to `getQueryResults` with `listTableData`](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/718)
-* [Add support for BigQuery getServiceAccount](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/885)
 
 ### google/cloud-datastore
 
