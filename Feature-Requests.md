@@ -58,7 +58,3 @@ This page tracks features requested by users, and accepted as future features by
 ### Compute
 
 * [Compute should use guzzle by default](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/359)
-
-### New APIs
-
-* [Add KMS](https://github.com/GoogleCloudPlatform/google-cloud-php/issues/315)
