@@ -7,7 +7,7 @@ This page tracks features requested by users, and accepted as future features by
 ### google/cloud-datastore
 
 * Rename `Key::keyObject()` to `Key::toArray()`. (major version)
-* Remove embedded entity to array.
+* Remove embedded entity to array. (major version)
 
 ### google/cloud-firestore
 
